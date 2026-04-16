@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+interfaces/frontend/node_modules/
+interfaces/frontend/dist/
+data/procurement_cache.json
+data/procurement_cache.json.tmp
